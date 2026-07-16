@@ -1,0 +1,116 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA pooled_TTE4
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote pooled_TTE4 (38 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE4_t0
+
+
+NOTE: Read 16 rows from pooled_TTE4.
+NOTE: Wrote pooled_TTE4_t0 (16 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=pooled_TTE4_t0
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset _modelAd_0 written with 16 observations.
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA pooled_TTE4_t1
+
+
+NOTE: Read 16 rows from pooled_TTE4.
+NOTE: Wrote pooled_TTE4_t1 (16 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=pooled_TTE4_t1
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset _modelAd_1 written with 16 observations.
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA pooled_TTE4_1 pooled_TTE4_0
+
+NOTE: Multi-output DATA step splits stream into: pooled_TTE4_1 pooled_TTE4_0
+
+NOTE: Read 38 rows from pooled_TTE4.
+NOTE: Wrote pooled_TTE4_1 (21 rows, 11 columns).
+NOTE: Wrote pooled_TTE4_0 (17 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table pooled_TTE4_11 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA pooled_TTE4_11
+
+
+NOTE: Read 21 rows from pooled_TTE4_11.
+NOTE: Wrote pooled_TTE4_11 (21 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE4_11
+
+
+NOTE: Read 21 rows from pooled_TTE4_11.
+NOTE: Wrote pooled_TTE4_11 (21 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table pooled_TTE4_00 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA pooled_TTE4_00
+
+
+NOTE: Read 17 rows from pooled_TTE4_00.
+NOTE: Wrote pooled_TTE4_00 (17 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE4_00
+
+
+NOTE: Read 17 rows from pooled_TTE4_00.
+NOTE: Wrote pooled_TTE4_00 (17 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE5
+
+
+NOTE: Read 21 rows from pooled_TTE4_11.
+NOTE: Read 38 rows from pooled_TTE4_00.
+NOTE: Wrote pooled_TTE5 (38 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE5
+
+
+NOTE: Read 38 rows from pooled_TTE5.
+NOTE: Wrote pooled_TTE5 (30 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=pooled_TTE5
+
+NOTE: PROC PRINT completed: 30 observations printed, 4 variables

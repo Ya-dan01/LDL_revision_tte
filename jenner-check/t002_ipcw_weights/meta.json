@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ipcw_weights",
+  "source_file": "SAS code for target trial emulation.sas",
+  "source_blob_sha": "bcd194aab87e87a6b71b4adc1658d75446b2a172",
+  "source_commit": "c2ca3f76e359f459058c9bca9fffd17582f29c95",
+  "notes": "STEP 3 (PROC LOGISTIC IP-weight denominator models by treatment arm) and STEP 4 (PROC SQL left join + 1/p unstabilized weight construction, including the time_b=0 reset and c=1 zero-out rules) adapted from the source script with a reduced covariate list (sex, drink_status0, age0, dis_duration, first_ldl, hospitalization0 in place of the ~90-covariate original) and a 20-subject mock pooled_TTE4 cohort, so the model converges cleanly. Added an explicit pre-filter DATA step ahead of each PROC LOGISTIC as a workaround for a confirmed Jenner bug (PROC LOGISTIC's inline WHERE statement is silently ignored, filed separately as a regression test) -- without the workaround the join fans out and produces spurious division-by-zero. Added PROC MEANS/PROC PRINT of the resulting weights since the original script has no print step at this stage."
+}

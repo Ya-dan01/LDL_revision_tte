@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T22:05:00Z",
+  "_captured_run_id": "r_e4c8baafb676473d8b5e3674888d2955",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pooled_TTE4 (38 rows, 11 columns).",
+    "NOTE: Wrote pooled_TTE4_1 (21 rows, 11 columns).",
+    "NOTE: Wrote pooled_TTE4_0 (17 rows, 11 columns).",
+    "NOTE: Wrote pooled_TTE5 (30 rows, 14 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "Division by zero"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

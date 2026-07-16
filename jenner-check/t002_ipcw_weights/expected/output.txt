@@ -1,0 +1,159 @@
+                                     
+---------------------------  --------
+Number of Observations Read        16
+Number of Observations Used        16
+
+            Response Profile            
+   Probability modeled is adhr_1='1'    
+
+Ordered Value  adhr_1    Total Frequency
+-------------  --------  ---------------
+            1  0                       8
+            2  1                       8
+
+     Class Level Information     
+
+Class            Levels  Values  
+-------------  --------  --------
+adhr_1                2  0 1     
+sex                   2  1 2     
+drink_status0         2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: adhr_1
+
+Criterion     Value
+---------  --------
+AIC          19.157
+-2 Log L      5.157
+SC           24.565
+
+               Analysis of Maximum Likelihood Estimates                
+
+Parameter         Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------------  --------  --------------  ---------------  ----------
+Intercept          -3.0970         15.1166           0.0420      0.8377
+sex                 3.4522          4.5038           0.5875      0.4434
+drink_status0       0.1008          1.5865           0.0040      0.9493
+age0                0.0354          0.2841           0.0156      0.9007
+dis_duration       -0.2233          1.3227           0.0285      0.8659
+first_ldl          -0.0457          3.4619           0.0002      0.9895
+hospitalization0   -0.1279          2.2597           0.0032      0.9549
+
+                         Odds Ratio Estimates                         
+
+Effect            Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+----------------  --------------  -----------------  -----------------
+sex                       31.571              0.005         215244.466
+drink_status0              1.106              0.049             24.787
+age0                       1.036              0.594              1.808
+dis_duration               0.800              0.060             10.687
+first_ldl                  0.955              0.001            845.104
+hospitalization0           0.880              0.010             73.783
+
+                                     
+---------------------------  --------
+Number of Observations Read        16
+Number of Observations Used        16
+
+            Response Profile            
+   Probability modeled is adhr_1='1'    
+
+Ordered Value  adhr_1    Total Frequency
+-------------  --------  ---------------
+            1  0                       7
+            2  1                       9
+
+     Class Level Information     
+
+Class            Levels  Values  
+-------------  --------  --------
+adhr_1                2  0 1     
+sex                   2  1 2     
+drink_status0         2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: adhr_1
+
+Criterion     Value
+---------  --------
+AIC          29.119
+-2 Log L     15.119
+SC           34.527
+
+               Analysis of Maximum Likelihood Estimates                
+
+Parameter         Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------------  --------  --------------  ---------------  ----------
+Intercept          -5.5410         14.4883           0.1463      0.7021
+sex                -7.4000          5.4168           1.8663      0.1719
+drink_status0       0.3198          1.5169           0.0444      0.8330
+age0                0.3451          0.3161           1.1917      0.2750
+dis_duration       -0.1254          2.3162           0.0029      0.9568
+first_ldl          -1.9241          4.3830           0.1927      0.6607
+hospitalization0   -3.5535          2.7611           1.6563      0.1981
+
+                         Odds Ratio Estimates                         
+
+Effect            Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+----------------  --------------  -----------------  -----------------
+sex                        0.001              0.000             24.946
+drink_status0              1.377              0.070             26.921
+age0                       1.412              0.760              2.624
+dis_duration               0.882              0.009             82.628
+first_ldl                  0.146              0.000            785.611
+hospitalization0           0.029              0.000              6.412
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum         Maximum
+ ------------------------------------------------------------------------------
+ unsw           30      6.1776103     26.4980072      1.0000000     146.3700234
+ ------------------------------------------------------------------------------
+
+
+  Obs  subjid  treat  time_b            unsw
+-----  ------  -----  ------  --------------
+    1       1      1       0               1
+    2       2      1       0               1
+    3       3      1       0               1
+    4       4      1       0               1
+    5       5      1       0               1
+    6       6      1       0               1
+    7       7      1       0               1
+    8       8      1       0               1
+    9       9      1       0               1
+   10      10      1       0               1
+   11      11      1       0               1
+   12      12      1       0               1
+   13      13      1       0               1
+   14      14      1       0               1
+   15      15      1       0               1
+   16      16      1       0               1
+   17       1      1       1    1.5563911647
+   18       3      1       1  146.3700234192
+   19       5      1       1    1.7458435829
+   20       7      1       1    6.4048779551
+   21       9      1       1    2.9191369863
+   22       1      0       0    1.1334886969
+   23       3      0       0    1.2577777834
+   24       5      0       0    1.1243787807
+   25       7      0       0    1.1363145682
+   26       9      0       0    1.1449874738
+   27      11      0       0    1.1479066201
+   28      13      0       0    1.1220913988
+   29      15      0       0    1.1316006265
+   30       1      0       1    1.1334886969
+
