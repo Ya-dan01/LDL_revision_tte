@@ -1,0 +1,92 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA d_all
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote d_all (12 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE3
+
+
+NOTE: Read 12 rows from d_all.
+NOTE: Wrote pooled_TTE3 (24 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=pooled_TTE3
+
+NOTE: Read 24 rows from pooled_TTE3.
+NOTE: Wrote pooled_TTE3 (24 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA pooled_TTE3
+
+
+NOTE: Read 24 rows from pooled_TTE3.
+NOTE: Wrote pooled_TTE3 (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE3_1
+
+
+NOTE: Read 24 rows from pooled_TTE3.
+NOTE: Wrote pooled_TTE3_1 (24 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE3_2
+
+
+NOTE: Read 24 rows from pooled_TTE3_1.
+NOTE: Wrote pooled_TTE3_2 (24 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nocensor censor
+
+NOTE: Multi-output DATA step splits stream into: nocensor censor
+
+NOTE: Read 24 rows from pooled_TTE3_2.
+NOTE: Wrote nocensor (13 rows, 13 columns).
+NOTE: Wrote censor (11 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=censor
+
+NOTE: Read 11 rows from censor.
+NOTE: Wrote censor (11 rows, 13 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA censor
+
+
+NOTE: Read 11 rows from censor.
+NOTE: Wrote censor (5 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pooled_TTE4
+
+
+NOTE: Read 13 rows from nocensor.
+NOTE: Read 18 rows from censor.
+NOTE: Wrote pooled_TTE4 (18 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=pooled_TTE4
+
+NOTE: Read 18 rows from pooled_TTE4.
+NOTE: Wrote pooled_TTE4 (18 rows, 13 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=pooled_TTE4
+
+NOTE: PROC PRINT completed: 18 observations printed, 9 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_treat_c.spec.json
+NOTE: PROC FREQ statement used.

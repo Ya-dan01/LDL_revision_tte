@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_weighted_hazard",
+  "source_file": "SAS code for target trial emulation.sas",
+  "source_blob_sha": "bcd194aab87e87a6b71b4adc1658d75446b2a172",
+  "source_commit": "c2ca3f76e359f459058c9bca9fffd17582f29c95",
+  "notes": "STEP 6 (IP-weighted PROC PHREG hazard ratio) and the 'Calculating the five-year risk difference' block (PROC GENMOD, the PROC SQL SELECT...INTO macro-variable trick, and the hand-rolled g-formula survival/risk-difference recursion) adapted from the source script with a reduced covariate list matching t002 and a small mock IPCW-weighted cohort (pooled_TTE6), sized so the logistic/GENMOD fit converges and the per-subject 5-year projection loop stays under the unlicensed-tier 100-observation output cap. Two workarounds for confirmed Jenner bugs (filed separately as regression tests): (1) &nvar is derived via PROC SQL COUNT(*) instead of PROC MEANS on a DF column, since Jenner's PROC GENMOD ParameterEstimates ODS table omits DF; (2) the '(Intercept)' parameter label from Jenner's GENMOD output is normalized to 'Intercept' to match documented SAS naming before it's used as a SAS ARRAY variable list. Also added treat1 = treat; before the array reference, since PROC GENMOD's PARAM=REF class-expansion names the design variable 'treat1' and the array picks that name up from &model but pooled_TTE7 has no such column of its own."
+}

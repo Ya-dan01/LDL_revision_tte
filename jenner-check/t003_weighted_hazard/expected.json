@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-16T22:20:00Z",
+  "_captured_run_id": "r_68c7ea6188cf4129802686ceef924db3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pooled_TTE6 (32 rows, 13 columns).",
+    "NOTE: DATA pooled_TTE7",
+    "NOTE: PROC GENMOD data=pooled_TTE7",
+    "NOTE: DATA both",
+    "NOTE: PROC PRINT data=results_1"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

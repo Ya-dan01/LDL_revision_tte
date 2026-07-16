@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T21:59:41Z",
+  "_captured_run_id": "r_680b4b5fea864f5b943e4541069711b8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pooled_TTE3 (24 rows, 9 columns).",
+    "NOTE: Wrote nocensor (13 rows, 13 columns).",
+    "NOTE: Wrote censor (11 rows, 13 columns).",
+    "NOTE: PROC PRINT completed: 18 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

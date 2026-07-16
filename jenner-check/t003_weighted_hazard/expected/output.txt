@@ -1,0 +1,104 @@
+                    The PHREG Procedure                     
+       Covariance Matrix: Sandwich (Robust) Estimator       
+
+Note                                                        
+------------------------------------------------------------
+COVSANDWICH option: using robust sandwich variance estimator
+
+        The PHREG Procedure        
+
+Criterion                     Value
+----------------------  -----------
+Number of Observations           32
+Number of Events                  9
+-2 LOG L                     32.131
+Convergence Status      0 Converged
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     21.5971         9      0.0102
+Wald                  5.4622         9      0.7923
+Score (Log-Rank)     13.9051         9      0.1257
+
+                                        Analysis of Maximum Likelihood Estimates                                        
+
+Parameter               DF   Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL   95% Upper CL
+----------------  --------  ---------  --------------  ----------  ----------  ------------  ------------  -------------
+TREAT_1                  1    1.39710         0.72573      3.7060      0.0542         4.043         0.975         16.768
+time_b                   1  -20.07350         2.43906     67.7332      <.0001         0.000         0.000          0.000
+SEX_1                    1   13.74483         3.17402     18.7525      <.0001    931758.763      1851.692  468854620.547
+DRINK_STATUS0_1          1    0.37474         0.44375      0.7132      0.3984         1.455         0.610          3.471
+age0                     1   -0.55903         0.08706     41.2324      <.0001         0.572         0.482          0.678
+dis_duration             1   -2.74556         0.69685     15.5234      <.0001         0.064         0.016          0.252
+first_ldl                1    9.24781         1.60933     33.0206      <.0001     10381.830       443.002     243299.829
+hospitalization0         1    4.68366         1.19088     15.4681      <.0001       108.165        10.481       1116.254
+time_b*time_b            1    1.27490         1.85453      0.4726      0.4918         3.578         0.094        135.601
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable              Y
+Distribution            binomial
+Link Function              logit
+Number of Observations        32
+
+   Analysis of Maximum Likelihood Parameter Estimates   
+
+Parameter    Estimate  Std Error  Chi-Square  Pr > ChiSq
+-----------  --------  ---------  ----------  ----------
+(Intercept)   -1.4069     1.0185      1.9080      0.1672
+treat1         2.7932     1.5124      3.4108      0.0648
+time_b         1.9490     1.9933      0.9560      0.3282
+time_b2       -0.6599     0.8993      0.5384      0.4631
+randtime_b    -1.7497     1.7589      0.9895      0.3199
+
+Criteria for Assessing Goodness of Fit
+
+Criterion          Value
+--------------  --------
+Deviance         47.0318
+Log Likelihood  -21.0533
+AIC              52.1066
+BIC              59.4353
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : s
+
+                                                              N
+                                         time_b    treat    Obs           Mean
+                                         -------------------------------------
+                                         0         0         10      0.8032787
+
+                                                   1         10      0.2000000
+
+                                         1         0         10      0.4252652
+
+                                                   1         10      0.0567568
+
+                                         2         0         10      0.2283832
+
+                                                   1         10      0.0398157
+
+                                         3         0         10      0.1866802
+
+                                                   1         10      0.0390669
+
+                                         4         0         10      0.1838366
+
+                                                   1         10      0.0390579
+                                         -------------------------------------
+
+
+  Obs  time_b        Surv_0        Surv_1            rd    revision_1    revision_0
+-----  ------  ------------  ------------  ------------  ------------  ------------
+    1       0             1             1             0             0             0
+    2       1  0.8032786885           0.2  0.6032786885           0.8  0.1967213115
+    3       2   0.425265188  0.0567567568  0.3685084312  0.9432432432   0.574734812
+    4       3  0.2283831566  0.0398157209  0.1885674357  0.9601842791  0.7716168434
+    5       4  0.1866801861  0.0390669382  0.1476132479  0.9609330618  0.8133198139
+    6       5  0.1838366429  0.0390579277  0.1447787152  0.9609420723  0.8161633571
+
